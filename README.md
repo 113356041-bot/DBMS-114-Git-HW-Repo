@@ -1,6 +1,6 @@
 # DBMS 114 Git Homework
 
-This repository contains the homework assignment for learning Git workflow.
+This repository contains the Week1 TA HW1 assignment for learning Git workflow.
 
 ## Tasks
 
